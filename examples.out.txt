@@ -1,0 +1,45 @@
+Conjecture (i): symmetric potentials
+two wells, barrier 30              F = 20      R = 0.9600805573985813  (radius 1.50e-178)  below 1: True   v = 6.03488e-7
+two wells, barrier 86              F = 80      R = 0.9002735150317851  (radius 2.77e-178)  below 1: True   v = 1.03440e-18
+  same potential (30), other force F = 10      R = 1.084210596686510  (radius 2.01e-178)  above 1: True   v = 1.07426e-8
+  same potential (30), other force F = 15      R = 1.065884625699680  (radius 1.92e-178)  above 1: True   v = 9.54850e-8
+  same potential (30), other force F = 25      R = 2.235502393241182  (radius 2.12e-178)  above 1: True   v = 1.82855e-6
+  same potential (30), other force F = 30      R = 5.994990769616000  (radius 4.83e-178)  above 1: True   v = 3.05660e-6
+  same potential (30), other force F = 60      R = 9.093107711097985  (radius 7.23e-178)  above 1: True   v = 1.74331e-5
+  window edge                      F = 17.65   R = 1.000227034703864  (radius 1.85e-178)  above 1: True   v = 2.71696e-7
+  window edge                      F = 17.66   R = 0.9999268361797434  (radius 1.82e-178)  below 1: True   v = 2.72703e-7
+  window edge                      F = 21.00   R = 0.9999272756591207  (radius 1.48e-178)  below 1: True   v = 8.05483e-7
+  window edge                      F = 21.01   R = 1.000655490133592  (radius 1.60e-178)  above 1: True   v = 8.07674e-7
+moderate barrier 12.01             F = 13.1    R = 0.9974236886572041  (radius 1.30e-178)  below 1: True   v = 0.0759384
+moderate barrier 16                F = 17.9    R = 0.9449735485150362  (radius 1.27e-178)  below 1: True   v = 0.0259830
+moderate barrier 30                F = 27.4    R = 0.8688261599770871  (radius 2.31e-178)  below 1: True   v = 7.95048e-5
+One well per period (V rises strictly on the half period)
+staircase A, height 515.91         F = 1000    R = 0.9879812230430102  (radius 2.43e-178)  below 1: True   v = 2.70635e-10
+staircase B, height 2027.71        F = 4000    R = 0.9001790544109053  (radius 3.16e-178)  below 1: True   v = 1.44101e-18
+staircase C, height 400            F = 743     R = 0.9819761309145528  (radius 1.90e-178)  below 1: True   v = 6.94319e-9
+one well, height 140.178           F = 251.9   R = 0.9999848185389704  (radius 1.85e-178)  below 1: True   v = 0.00294142
+  same, other force                F = 251.5   R = 1.003276608835161  (radius 1.57e-178)  above 1: True   v = 0.00260147
+  same, other force                F = 252.3   R = 1.003931505753109  (radius 2.04e-178)  above 1: True   v = 0.00330677
+  staircase A, other force         F = 900     R = 1.150288085293862  (radius 6.55e-178)  above 1: True   v = 9.61783e-29
+  staircase A, other force         F = 950     R = 1.164103526425424  (radius 3.99e-178)  above 1: True   v = 2.35710e-19
+  staircase A, other force         F = 1050    R = 86.49915849657459  (radius 1.53e-176)  above 1: True   v = 1.21161e-9
+  staircase A, other force         F = 1100    R = 87.19111931574828  (radius 1.56e-176)  above 1: True   v = 1.61576e-9
+  window edge                      F = 999.17  R = 1.000119341932389  (radius 2.55e-178)  above 1: True   v = 2.09548e-10
+  window edge                      F = 999.18  R = 0.9998479460194437  (radius 2.54e-178)  below 1: True   v = 2.10222e-10
+  window edge                      F = 1000.59 R = 0.9995930803880715  (radius 2.49e-178)  below 1: True   v = 3.19863e-10
+  window edge                      F = 1000.61 R = 1.000414931835947  (radius 2.48e-178)  above 1: True   v = 3.21606e-10
+Conjecture (ii): one minimum, one maximum at a = 0.6
+  F = -0.53  R - 1 = 5.29665280438e-5  (radius 1.43e-178)
+  F = -0.52  R - 1 = -7.76502048586e-5  (radius 1.41e-178)
+  F = -0.5   R - 1 = -0.000324456667324  (radius 1.47e-178)
+  F = -0.1   R - 1 = -0.00108423713746  (radius 2.46e-178)
+  F = -0.01  R - 1 = -0.000131577777619  (radius 6.76e-178)
+  F = -0.001 R - 1 = -1.33891234635e-5  (radius 2.38e-177)
+  F = 0.001  R - 1 = 1.34405255675e-5  (radius 2.71e-177)
+  F = 0.01   R - 1 = 0.000136717959158  (radius 9.92e-177)
+  F = 0.1    R - 1 = 0.00159796688977  (radius 2.95e-178)
+precision check: staircase B at 600, 2000 and 8000 bits
+   600 0.9001790544109053320719639  (radius 3.16e-178)
+   2000 0.9001790544109053320719639  (radius 1.13e-599)
+   8000 0.9001790544109053320719639  (radius 7.56e-2406)
+0.0 s

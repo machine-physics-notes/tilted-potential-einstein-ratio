@@ -1,0 +1,12 @@
+m   6  no violation in this log
+m  10  height 9.900 kT  F 15.9839  wells 8.69 kT deep  R = 0.9992688418  (radius 3.28e-178)  certified below 1: True  v = 0.16386  (search value 0.99926884)
+m  15  height 9.450 kT  F 18.5588  wells 8.27 kT deep  R = 0.9993883783  (radius 3.50e-178)  certified below 1: True  v = 0.24342  (search value 0.99938838)
+m  20  height 9.050 kT  F 20.3323  wells 8.15 kT deep  R = 0.9996419601  (radius 3.31e-178)  certified below 1: True  v = 0.21605  (search value 0.99964196)
+m  30  height 8.700 kT  F 23.7507  wells 7.85 kT deep  R = 0.9994495761  (radius 4.17e-178)  certified below 1: True  v = 0.30964  (search value 0.99944958)
+m  45  height 8.400 kT  F 27.9007  wells 7.60 kT deep  R = 0.9995750526  (radius 4.47e-178)  certified below 1: True  v = 0.43057  (search value 0.99957505)
+m  60  height 8.200 kT  F 31.4079  wells 7.45 kT deep  R = 0.9999395578  (radius 5.48e-178)  certified below 1: True  v = 0.53884  (search value 0.99993956)
+m  90  height 8.000 kT  F 37.2619  wells 7.28 kT deep  R = 0.9998769685  (radius 6.54e-178)  certified below 1: True  v = 0.71527  (search value 0.99987697)
+m 130  height 7.850 kT  F 43.6134  wells 7.17 kT deep  R = 0.9998503994  (radius 7.10e-178)  certified below 1: True  v = 0.90971  (search value 0.99985040)
+m 200  height 7.700 kT  F 52.6027  wells 7.06 kT deep  R = 0.9998867738  (radius 1.03e-177)  certified below 1: True  v = 1.1891  (search value 0.99988677)
+m 400  height 7.550 kT  F 69.6498  wells 7.00 kT deep  R = 0.9996681595  (radius 1.65e-177)  certified below 1: True  v = 1.7114  (search value 0.99966816)
+m 800  height 7.400 kT  F 90.4078  wells 7.40 kT deep  R = 0.9997662464  (radius 2.55e-177)  certified below 1: True  v = 2.3938  (search value 0.99976625)

@@ -1,0 +1,17 @@
+steep maximum cL, cR, a, b = -250.0 220.0 0.05 0.05
+   exact     pR 0.468088  mR 2.041357e-04  mL 1.861792e-04  vR 6.980785e-09  vL 5.353296e-09
+   dt 4e-09  pR 0.468425 (+0.23 se)  mR 2.04567e-04 = exact x 1.0021 (+1.22 se)  vR = exact x 1.003 (n 56211)  mL 1.86760e-04 = exact x 1.0031 (+1.99 se)  vL = exact x 1.016 (n 63789)
+   dt 1e-09  pR 0.467933 (-0.11 se)  mR 2.03753e-04 = exact x 0.9981 (-1.09 se)  vR = exact x 0.988 (n 56152)  mL 1.86387e-04 = exact x 1.0011 (+0.72 se)  vL = exact x 0.988 (n 63848)
+steep slope cL, cR, a, b = 240.0 90.0 0.05 0.05
+   exact     pR 0.999984  mR 4.792435e-04  mL 3.317332e-04  vR 7.866005e-08  vL 5.113551e-08
+   dt 4e-09  pR 0.999992 (+0.94 se)  mR 4.79500e-04 = exact x 1.0005 (+0.32 se)  vR = exact x 0.989 (n 119999)  L: only 1 exits
+   dt 1e-09  pR 0.999992 (+0.94 se)  mR 4.79487e-04 = exact x 1.0005 (+0.30 se)  vR = exact x 1.000 (n 119999)  L: only 1 exits
+steep slope against the drift cL, cR, a, b = -230.0 -60.0 0.05 0.05
+   exact     pR 0.013484  mR 4.390747e-04  mL 2.535593e-04  vR 6.700477e-08  vL 2.500403e-08
+   dt 4e-09  pR 0.013517 (+0.10 se)  mR 4.44096e-04 = exact x 1.0114 (+0.75 se)  vR = exact x 1.083 (n 1622)  mL 2.53982e-04 = exact x 1.0017 (+0.92 se)  vL = exact x 0.996 (n 118378)
+   dt 1e-09  pR 0.013350 (-0.40 se)  mR 4.37773e-04 = exact x 0.9970 (-0.20 se)  vR = exact x 0.985 (n 1602)  mL 2.54067e-04 = exact x 1.0020 (+1.09 se)  vL = exact x 1.031 (n 118398)
+steep narrow well (depths 3 and 2.6 kT) cL, cR, a, b = 250.0 -220.0 0.012 0.012
+   exact     pR 0.563439  mR 2.333662e-04  mL 2.327900e-04  vR 4.808565e-08  vL 4.807271e-08
+   dt 4e-09  pR 0.563725 (+0.20 se)  mR 2.37789e-04 = exact x 1.0190 (+5.15 se)  vR = exact x 1.037 (n 67647)  mL 2.35923e-04 = exact x 1.0135 (+3.25 se)  vL = exact x 1.013 (n 52353)
+   dt 1e-09  pR 0.563200 (-0.17 se)  mR 2.34702e-04 = exact x 1.0057 (+1.57 se)  vR = exact x 1.012 (n 67584)  mL 2.35672e-04 = exact x 1.0124 (+2.96 se)  vL = exact x 1.030 (n 52416)
+(A fifth case, a steep well with one shallow side, was stopped unfinished: about 2e6 steps per walk at dt = 1e-9.)

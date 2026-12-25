@@ -1,0 +1,20 @@
+F = 16.9  crossings 2.40e+07  jumps/crossing 5146  233.0 s
+   v  simulated 0.02197664 +- 0.00000240   certified 0.02197729   difference -0.27 standard errors
+   D  simulated 0.00370633 +- 0.00000127   certified 0.00370567   difference +0.52 standard errors
+F = 17.4  crossings 2.40e+07  jumps/crossing 4516  198.9 s
+   v  simulated 0.02394306 +- 0.00000255   certified 0.02394217   difference +0.35 standard errors
+   D  simulated 0.00381375 +- 0.00000129   certified 0.00381364   difference +0.09 standard errors
+F = 17.9  crossings 2.40e+07  jumps/crossing 3967  169.6 s
+   v  simulated 0.02598665 +- 0.00000262   certified 0.02598298   difference +1.40 standard errors
+   D  simulated 0.00392475 +- 0.00000134   certified 0.00392443   difference +0.24 standard errors
+F = 18.4  crossings 2.40e+07  jumps/crossing 3492  250.8 s
+   v  simulated 0.02809419 +- 0.00000273   certified 0.02809276   difference +0.53 standard errors
+   D  simulated 0.00404351 +- 0.00000134   certified 0.00404164   difference +1.40 standard errors
+F = 18.9  crossings 2.40e+07  jumps/crossing 3077  139.5 s
+   v  simulated 0.03025976 +- 0.00000292   certified 0.03026431   difference -1.56 standard errors
+   D  simulated 0.00416580 +- 0.00000131   certified 0.00416870   difference -2.21 standard errors
+
+difference quotient with d = 0.5: simulated 0.00415113 +- 0.00000374; certified quotient 0.00415058 (certified derivative 0.00415295); difference +0.15 standard errors
+   R = D/quotient at F = 17.9: simulated 0.94547 +- 0.00091; certified with the same quotient 0.94551 (with the derivative 0.94497); difference -0.05 standard errors; below 1 by 59.9 standard errors
+difference quotient with d = 1: simulated 0.00414156 +- 0.00000189; certified quotient 0.00414351 (certified derivative 0.00415295); difference -1.03 standard errors
+   R = D/quotient at F = 17.9: simulated 0.94765 +- 0.00054; certified with the same quotient 0.94713 (with the derivative 0.94497); difference +0.97 standard errors; below 1 by 97.0 standard errors

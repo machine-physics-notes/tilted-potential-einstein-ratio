@@ -1,0 +1,11 @@
+wells cut into the plateau  10   height 9.900 kT   F 15.9839   R = 0.9992688418  (radius 3.28e-178)   below 1: True   v = 0.16386
+wells cut into the plateau  15   height 9.450 kT   F 18.5588   R = 0.9993883783  (radius 3.50e-178)   below 1: True   v = 0.24342
+wells cut into the plateau  20   height 9.050 kT   F 20.3323   R = 0.9996419601  (radius 3.31e-178)   below 1: True   v = 0.21605
+wells cut into the plateau  30   height 8.700 kT   F 23.7507   R = 0.9994495761  (radius 4.17e-178)   below 1: True   v = 0.30964
+wells cut into the plateau  45   height 8.400 kT   F 27.9007   R = 0.9995750526  (radius 4.47e-178)   below 1: True   v = 0.43057
+wells cut into the plateau  60   height 8.200 kT   F 31.4079   R = 0.9999395578  (radius 5.48e-178)   below 1: True   v = 0.53884
+wells cut into the plateau  90   height 8.000 kT   F 37.2619   R = 0.9998769685  (radius 6.54e-178)   below 1: True   v = 0.71527
+wells cut into the plateau 130   height 7.850 kT   F 43.6134   R = 0.9998503994  (radius 7.10e-178)   below 1: True   v = 0.90971
+wells cut into the plateau 200   height 7.700 kT   F 52.6027   R = 0.9998867738  (radius 1.03e-177)   below 1: True   v = 1.1891
+wells cut into the plateau 400   height 7.550 kT   F 69.6498   R = 0.9996681595  (radius 1.65e-177)   below 1: True   v = 1.7114
+wells cut into the plateau 800   height 7.400 kT   F 90.4078   R = 0.9997662464  (radius 2.55e-177)   below 1: True   v = 2.3938

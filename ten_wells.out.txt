@@ -1,0 +1,34 @@
+Ten wells per period: the shape found by GPT-6 against the comb, Python 3.11.15, mpmath 1.4.1
+
+== control: the comb with ten equal wells, height 9.9, F = 15.9839
+nodes on the period: 41 | height: 99/10 = 9.9000 | wells per period: 11, one of them the wide main well | exactly mirror-symmetric: True
+dmu.py (balls):               R = [0.999268841843030604846385170091 +/- 5.34e-32]
+                              v = [0.163859617590033620 +/- 9.10e-20]   mu = [0.0167795850203616533 +/- 3.97e-20]   D = [0.0167673164899034544 +/- 4.24e-20]
+transfer_matrix.py (interval): R in [0.999268841843030604846385170091, 0.999268841843030604846385170091]
+the two enclosures overlap: True | both give R < 1 with certainty: True | dmu.py against itself: (v(F + 1e-12) - v(F - 1e-12)) / 2e-12 = [0.0167795850203616533 +/- 3.97e-20], relative difference from mu 8.7e-28
+equal to the value stored in comb_certify.json (0.999268841843): True
+
+== the shape with ten unequal wells, height 9.5, F = 15.14142619
+nodes on the period: 41 | height: 19/2 = 9.5000 | wells per period: 11, one of them the wide main well | exactly mirror-symmetric: True
+dmu.py (balls):               R = [0.994871814683237254992769501870 +/- 4.18e-31]
+                              v = [0.125847396821714131 +/- 1.16e-19]   mu = [0.0141747744605324391 +/- 3.60e-20]   D = [0.0141020835902755131 +/- 5.00e-20]
+transfer_matrix.py (interval): R in [0.99487181468323725499276950187, 0.99487181468323725499276950187]
+the two enclosures overlap: True | both give R < 1 with certainty: True | dmu.py against itself: (v(F + 1e-12) - v(F - 1e-12)) / 2e-12 = [0.0141747744605324391 +/- 3.60e-20], relative difference from mu 1.3e-27
+the interval reported by GPT-6 (0.99487181468323725, 0.99487181468323726) meets our ball: True
+
+== the same shape at lower heights, only the force tuned again (R certified with dmu.py)
+height 9.50  F = 15.148156  R = [0.9948716094805129 +/- 3.20e-17]  R < 1 certified
+height 9.45  F = 15.105582  R = [0.9958157677513070 +/- 2.12e-17]  R < 1 certified
+height 9.40  F = 15.062715  R = [0.9967701089436243 +/- 8.30e-18]  R < 1 certified
+height 9.35  F = 15.019970  R = [0.9977346343759276 +/- 2.81e-17]  R < 1 certified
+height 9.30  F = 14.976930  R = [0.9987093416457779 +/- 3.68e-18]  R < 1 certified
+height 9.25  F = 14.934428  R = [0.9996942257907239 +/- 2.50e-17]  R < 1 certified
+height 9.20  F = 14.891633  R = [1.000689277463737 +/- 4.11e-16]  R > 1 at the best force found
+lowest height of this shape with a certified violation, in steps of 0.05: 9.25 kT (F = 14.934428, R = [0.9996942257907239 +/- 2.50e-17])
+
+== where R < 1: forces from 0.1 to 60 in steps of 0.05 (numerical, not certified)
+height 9.50: R < 1 for F between 14.0576 and 16.2263, one window, 14.3 percent of its centre; smallest R on the grid 0.994872 at F = 15.15
+height 9.25: R < 1 for F between 14.6651 and 15.2026, one window, 3.6 percent of its centre; smallest R on the grid 0.999695 at F = 14.95
+height 9.20: no force from 0.1 to 60 with R < 1; smallest R on the grid 1.000183 at F = 0.10
+
+ALL CHECKS HOLD: True

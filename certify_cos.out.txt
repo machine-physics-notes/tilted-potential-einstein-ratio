@@ -1,0 +1,5 @@
+M = 500: R(interpolant) = 0.99006760898568  (radius 8.64e-117), delta <= 2.891e-03, certified R(V) <= 1.01323288790, height <= 19.984143, v ~ 4.0215e-5
+M = 1000: R(interpolant) = 0.99006626533389  (radius 1.61e-116), delta <= 7.228e-04, certified R(V) <= 0.995807446068, height <= 19.979807, v ~ 4.0140e-5
+M = 2000: R(interpolant) = 0.99006596804970  (radius 1.01e-115), delta <= 1.807e-04, certified R(V) <= 0.991498152206, height <= 19.978734, v ~ 4.0122e-5
+M = 4000: R(interpolant) = 0.99006589614575  (radius 1.34e-114), delta <= 4.517e-05, certified R(V) <= 0.990423748098, height <= 19.978601, v ~ 4.0117e-5
+M = 8000: R(interpolant) = 0.99006587832088  (radius 1.76e-115), delta <= 1.129e-05, certified R(V) <= 0.990155329184, height <= 19.978533, v ~ 4.0116e-5

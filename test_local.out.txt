@@ -1,0 +1,20 @@
+maximum, symmetric interval cL, cR, a, b = -20.0 25.0 0.05 0.05
+   exact      pR 0.525490  mR 8.857451e-04  mL 8.894241e-04  vR 4.468784e-07  vL 4.485709e-07
+   dt 4e-08   pR 0.525883  mR 8.909841e-04  mL 8.975130e-04  vR 4.528135e-07  vL 4.607827e-07   ratios to exact: mR 1.0059 mL 1.0091 vR 1.0133 vL 1.0272; (pR - exact)/se 0.27; se(mR)/mR 0.0030; 14.5 s
+   dt 1e-08   pR 0.525817  mR 8.894916e-04  mL 8.909959e-04  vR 4.496172e-07  vL 4.514308e-07   ratios to exact: mR 1.0042 mL 1.0018 vR 1.0061 vL 1.0064; (pR - exact)/se 0.23; se(mR)/mR 0.0030; 46.2 s
+slope cL, cR, a, b = 30.0 80.0 0.05 0.05
+   exact      pR 0.904377  mR 6.307527e-04  mL 6.967652e-04  vR 2.009416e-07  vL 2.265449e-07
+   dt 4e-08   pR 0.905642  mR 6.337709e-04  mL 7.002909e-04  vR 2.010601e-07  vL 2.290788e-07   ratios to exact: mR 1.0048 mL 1.0051 vR 1.0006 vL 1.0112; (pR - exact)/se 1.50; se(mR)/mR 0.0021; 12.4 s
+   dt 1e-08   pR 0.904575  mR 6.315912e-04  mL 6.893409e-04  vR 2.021867e-07  vL 2.215781e-07   ratios to exact: mR 1.0013 mL 0.9893 vR 1.0062 vL 0.9781; (pR - exact)/se 0.23; se(mR)/mR 0.0022; 77.5 s
+well (depths 3 and 2.5 kT) cL, cR, a, b = 60.0 -50.0 0.05 0.05
+   exact      pR 0.587165  mR 3.889529e-03  mL 3.875782e-03  vR 1.327399e-05  vL 1.326859e-05
+   dt 4e-08   pR 0.586817  mR 3.907192e-03  mL 3.910007e-03  vR 1.329294e-05  vL 1.348100e-05   ratios to exact: mR 1.0045 mL 1.0088 vR 1.0014 vL 1.0160; (pR - exact)/se -0.25; se(mR)/mR 0.0035; 68.3 s
+   dt 1e-08   pR 0.589775  mR 3.915748e-03  mL 3.877455e-03  vR 1.371036e-05  vL 1.338563e-05   ratios to exact: mR 1.0067 mL 1.0004 vR 1.0329 vL 1.0088; (pR - exact)/se 1.84; se(mR)/mR 0.0036; 243.5 s
+well, unequal lengths cL, cR, a, b = 70.0 -40.0 0.05 0.03
+   exact      pR 0.887764  mR 1.254039e-03  mL 1.458124e-03  vR 1.426418e-06  vL 1.460035e-06
+   dt 4e-08   pR 0.888142  mR 1.266253e-03  mL 1.495121e-03  vR 1.443685e-06  vL 1.518980e-06   ratios to exact: mR 1.0097 mL 1.0254 vR 1.0121 vL 1.0404; (pR - exact)/se 0.41; se(mR)/mR 0.0029; 20.1 s
+   dt 1e-08   pR 0.888525  mR 1.259732e-03  mL 1.449107e-03  vR 1.442289e-06  vL 1.424566e-06   ratios to exact: mR 1.0045 mL 0.9938 vR 1.0111 vL 0.9757; (pR - exact)/se 0.84; se(mR)/mR 0.0029; 64.9 s
+slope against the drift cL, cR, a, b = -40.0 -15.0 0.04 0.05
+   exact      pR 0.211319  mR 8.636816e-04  mL 7.068103e-04  vR 3.924345e-07  vL 3.500949e-07
+   dt 4e-08   pR 0.210542  mR 8.637835e-04  mL 7.142405e-04  vR 3.932416e-07  vL 3.597190e-07   ratios to exact: mR 1.0001 mL 1.0105 vR 1.0021 vL 1.0275; (pR - exact)/se -0.66; se(mR)/mR 0.0046; 9.0 s
+   dt 1e-08   pR 0.212125  mR 8.624359e-04  mL 7.083217e-04  vR 4.031503e-07  vL 3.538654e-07   ratios to exact: mR 0.9986 mL 1.0021 vR 1.0273 vL 1.0108; (pR - exact)/se 0.68; se(mR)/mR 0.0046; 33.7 s
